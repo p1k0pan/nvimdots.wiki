@@ -12,6 +12,7 @@ dependency:
 
 1. git remote -v
 2. git checkout main
+3. git fetch upstream
 3. git merge upstream/main
 4. git push
 5. git checkout mich
